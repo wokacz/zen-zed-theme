@@ -1,0 +1,7 @@
+id = "zen-theme"
+name = "Zen Theme"
+version = "1.0.0"
+schema_version = 1
+authors = ["Łukasz Wokacz"]
+description = ""
+repository = "https://github.com/wokacz/zen-zed-theme"
